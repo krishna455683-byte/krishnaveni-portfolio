@@ -254,7 +254,3 @@ header {
     transition: 0.3s;
 }
 
-.about-box:hover,
-.education-card:hover,
-.contact-box:hover {
-    border-color: #00e5ff;}

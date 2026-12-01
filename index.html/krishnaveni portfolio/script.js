@@ -38,7 +38,7 @@ function typeEffect() {
 
     setTimeout(typeEffect, deleting ? 50 : 100);
 }
-typeEffect();
+typeEffect(E);
 
 const sections = document.querySelectorAll(".section");
 
